@@ -87,7 +87,32 @@ with tempfile.TemporaryDirectory(prefix='larkdraw-test-report-check-') as tempor
     fixture_gate.write_text(release_gate)
     fixture_gate.chmod(0o755)
     shutil.copy2(root / 'scripts/check-app-store-listing.py', checkout / 'scripts/check-app-store-listing.py')
-    shutil.copy2(root / 'design/app-store-listing-draft.md', checkout / 'design/app-store-listing-draft.md')
+    (checkout / 'design/app-store-listing-draft.md').write_text('''# Isolated listing fixture
+- Name: `fixture-app`
+- Privacy Policy URL: pending
+- Support URL: pending
+- Copyright field draft: pending
+
+## English (U.S.)
+### Subtitle
+Test subtitle
+### Promotional text
+Test promotional text
+### Description
+Test description
+### Keywords
+vector,illustration
+
+## 简体中文
+### 副标题
+测试副标题
+### 推广文本
+测试推广文本
+### 描述
+测试描述
+### 关键词
+矢量设计,插画绘制
+''')
     tools = work / 'bin'
     tools.mkdir()
     swift = tools / 'swift'

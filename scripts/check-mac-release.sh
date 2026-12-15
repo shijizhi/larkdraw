@@ -41,7 +41,14 @@ xcodebuild -version
 swift --version
 sw_vers
 STAGE=store-listing
-python3 scripts/check-app-store-listing.py
+if [[ -f design/app-store-listing-draft.md ]]; then
+  python3 scripts/check-app-store-listing.py
+elif grep -Eq '^/?design/app-store-listing-draft\.md[[:space:]]+export-ignore([[:space:]]|$)' .gitattributes 2>/dev/null; then
+  echo "Skipping App Store listing validation because its private draft is explicitly export-ignored in this source snapshot."
+else
+  echo "App Store listing draft is missing without an export-ignore rule." >&2
+  exit 2
+fi
 STAGE=build-tests
 swift build --build-tests
 STAGE=test-inventory
