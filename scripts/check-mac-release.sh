@@ -54,7 +54,7 @@ swift build --build-tests
 STAGE=test-inventory
 swift test list --skip-build > "$REPORTS/test-inventory.txt"
 STAGE=tests
-LARKDRAW_VERBOSE_METAL_TRACE=1 swift test --skip-build --xunit-output "$REPORTS/tests.xml"
+MTL_DEBUG_LAYER=1 swift test --skip-build --xunit-output "$REPORTS/tests.xml"
 STAGE=verify-test-results
 python3 scripts/verify-test-results.py --inventory "$REPORTS/test-inventory.txt" \
   --report-directory "$REPORTS" --summary "$REPORTS/test-summary.json"

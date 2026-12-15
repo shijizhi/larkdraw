@@ -12,7 +12,6 @@ final class CanvasMetalRenderer {
     // summaries for a large imported page can block the process through the
     // Xcode console and masquerade as a rendering or scene-tree stall.
     private static let verboseTraceEnabled = ProcessInfo.processInfo.arguments.contains("-LarkDrawVerboseMetalTrace")
-        || ProcessInfo.processInfo.environment["LARKDRAW_VERBOSE_METAL_TRACE"] == "1"
 
     private static let shaderSource = """
     #include <metal_stdlib>
@@ -1897,9 +1896,9 @@ final class CanvasMetalRenderer {
         guard targetTexture.device.registryID == device.registryID,
               targetTexture.textureType == .type2D,
               targetTexture.sampleCount == 1,
-              targetTexture.pixelFormat == .bgra8Unorm,
+              targetTexture.pixelFormat == .bgra8Unorm_srgb,
               targetTexture.usage.contains(.renderTarget) else {
-            print("[MetalFrame] rejected target texture: expected a single-sample BGRA8 2D render target from the renderer device")
+            print("[MetalFrame] rejected target texture: expected a single-sample BGRA8 sRGB 2D render target from the renderer device")
             return nil
         }
         guard frameLimiter.acquire() else {
@@ -2997,9 +2996,6 @@ final class CanvasMetalRenderer {
             print("[MetalTexture] rejected transient texture \(width)x\(height) (maximum 16384)")
             return nil
         }
-        if Self.verboseTraceEnabled {
-            print("[MetalResourceTrace] transient begin format=\(pixelFormat.rawValue) size=\(width)x\(height) usage=\(usage.rawValue)")
-        }
         guard let lease = transientTexturePool.acquire(
             device: device,
             width: width,
@@ -3008,9 +3004,6 @@ final class CanvasMetalRenderer {
             usage: usage
         ) else {
             return nil
-        }
-        if Self.verboseTraceEnabled {
-            print("[MetalResourceTrace] transient ready format=\(pixelFormat.rawValue) size=\(width)x\(height)")
         }
         commandBuffer.addCompletedHandler { _ in
             lease.release()
@@ -3209,17 +3202,11 @@ final class CanvasMetalRenderer {
             case .stencil(let vertices, _, _): colorVertices.append(contentsOf: vertices)
             }
         }
-        if Self.verboseTraceEnabled {
-            print("[MetalResourceTrace] static vertex buffer begin colorVertices=\(colorVertices.count) textureVertices=\(textureVertices.count)")
-        }
         guard let vertexBuffer = device.makeBuffer(bytes: colorVertices,
                                                    length: max(1, colorVertices.count * MemoryLayout<Vertex>.stride),
                                                    options: .storageModeShared) else {
             print("[MetalFrame] static GPU scene build failed: color vertex buffer")
             return nil
-        }
-        if Self.verboseTraceEnabled {
-            print("[MetalResourceTrace] static vertex buffer ready")
         }
         let textureVertexBuffer = textureVertices.isEmpty ? nil : device.makeBuffer(
             bytes: textureVertices,
@@ -3232,9 +3219,6 @@ final class CanvasMetalRenderer {
         descriptor.inheritBuffers = false
         descriptor.maxVertexBufferBindCount = 2
         descriptor.maxFragmentBufferBindCount = 2
-        if Self.verboseTraceEnabled {
-            print("[MetalResourceTrace] indirect command buffer begin commands=\(cachedDraws.count)")
-        }
         guard let indirectBuffer = device.makeIndirectCommandBuffer(
             descriptor: descriptor, maxCommandCount: cachedDraws.count, options: .storageModeShared),
               let cameraUniformBuffer = device.makeBuffer(
@@ -3243,9 +3227,6 @@ final class CanvasMetalRenderer {
               ) else {
             print("[MetalFrame] static GPU scene build failed: indirect buffer commands=\(cachedDraws.count)")
             return nil
-        }
-        if Self.verboseTraceEnabled {
-            print("[MetalResourceTrace] indirect command buffer ready commands=\(cachedDraws.count)")
         }
 
         var textureOffset = 0
@@ -10065,16 +10046,29 @@ final class CanvasMetalRenderer {
         let bytesPerRow = width * 4
         let byteCount = bytesPerRow * height
 
-        guard let colorTexture = makeOffscreenTexture(width: width, height: height, pixelFormat: .bgra8Unorm),
-              let depthStencilTexture = makeOffscreenTexture(width: width, height: height, pixelFormat: .depth32Float_stencil8),
-              let readbackBuffer = device.makeBuffer(length: byteCount, options: .storageModeShared),
-              let commandBuffer = commandQueue.makeCommandBuffer(),
+        guard let colorTexture = makeOffscreenTexture(width: width, height: height, pixelFormat: .bgra8Unorm) else {
+            print("[MetalExport] unable to allocate export render target")
+            return nil
+        }
+        guard let depthStencilTexture = makeOffscreenTexture(
+            width: width,
+            height: height,
+            pixelFormat: .depth32Float_stencil8
+        ) else {
+            print("[MetalExport] unable to allocate export depth-stencil attachment")
+            return nil
+        }
+        guard let readbackBuffer = device.makeBuffer(length: byteCount, options: .storageModeShared) else {
+            print("[MetalExport] unable to allocate export readback buffer")
+            return nil
+        }
+        guard let commandBuffer = commandQueue.makeCommandBuffer(),
               let descriptor = makeOffscreenRenderPassDescriptor(
                 colorTexture: colorTexture,
                 depthStencilTexture: depthStencilTexture
               ),
               let encoder = commandBuffer.makeRenderCommandEncoder(descriptor: descriptor) else {
-            print("[MetalExport] unable to allocate export render target")
+            print("[MetalExport] unable to create export render pass")
             return nil
         }
 

@@ -355,7 +355,7 @@ struct MetalRendererIntegrationTests {
 
 private func makeOffscreenRenderTarget(device: MTLDevice, size: CGSize) throws -> MTLTexture {
     let descriptor = MTLTextureDescriptor.texture2DDescriptor(
-        pixelFormat: .bgra8Unorm,
+        pixelFormat: .bgra8Unorm_srgb,
         width: Int(size.width),
         height: Int(size.height),
         mipmapped: false
