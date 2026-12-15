@@ -9,14 +9,169 @@ import QuartzCore
 import Foundation
 import Testing
 
-@MainActor
-@Test func metalRendererCompilesAllGPUPipelines() throws {
-    guard let device = MTLCreateSystemDefaultDevice() else {
-        print("[Benchmark] Metal device unavailable, skipping renderer pipeline validation")
-        return
+@Suite(.serialized)
+struct MetalRendererIntegrationTests {
+
+    @MainActor
+    @Test func metalRendererCompilesAllGPUPipelines() throws {
+        guard let device = MTLCreateSystemDefaultDevice() else {
+            print("[Benchmark] Metal device unavailable, skipping renderer pipeline validation")
+            return
+        }
+        #expect(CanvasMetalRenderer(device: device) != nil)
     }
-    #expect(CanvasMetalRenderer(device: device) != nil)
+
+    @MainActor
+    @Test func metalRendererExportsSelectedNodeToOffscreenTexture() throws {
+        guard let device = MTLCreateSystemDefaultDevice() else {
+            print("[Benchmark] Metal device unavailable, skipping offscreen export validation")
+            return
+        }
+        guard let renderer = CanvasMetalRenderer(device: device) else {
+            #expect(Bool(false), "Metal renderer initialization failed")
+            return
+        }
+
+        let pageID = NodeID()
+        let nodeID = NodeID()
+        let document = DesignDocument(pages: [
+            DesignPage(id: pageID, rootLayers: [
+                DesignNode(
+                    id: nodeID,
+                    name: "Export Rectangle",
+                    bounds: Rect2D(origin: Point2D(x: 12, y: 8), size: Size2D(width: 64, height: 32)),
+                    fills: [FillStyle(color: .hex("#4F8CFF"))],
+                    nodePayload: .rectangle(.init())
+                )
+            ])
+        ])
+        let scene = SceneBuilder().build(from: document, pageID: pageID)
+
+        let image = try #require(renderer.exportNodeImage(for: nodeID, in: scene, scale: 1))
+        #expect(image.width == 64)
+        #expect(image.height == 32)
+
+        let doubleScaleImage = try #require(renderer.exportNodeImage(for: nodeID, in: scene, scale: 2))
+        #expect(doubleScaleImage.width == 128)
+        #expect(doubleScaleImage.height == 64)
+    }
+
+    @MainActor
+    @Test func metalRendererSubmitsCachedViewportFrames() throws {
+        guard let device = MTLCreateSystemDefaultDevice() else {
+            print("[Benchmark] Metal device unavailable, skipping cached viewport submission")
+            return
+        }
+        guard let renderer = CanvasMetalRenderer(device: device) else {
+            #expect(Bool(false), "Metal renderer initialization failed")
+            return
+        }
+
+        let fixture = makeSyntheticBenchmarkDocument(totalLeafNodes: 1200)
+        var scene = SceneBuilder().build(from: fixture.document, pageID: fixture.pageID)
+        // Exercise the non-flat renderer topology that Sketch imports use: an
+        // Artboard clip containing a ShapeGroup. Pan frames must still execute
+        // the compiled Metal command stream rather than re-walking these nodes.
+        scene.rootNodes[0].children[0].nodePayload = .group(.init(isSketchShapeGroup: true))
+        // Ordinary document-space shadows are also cacheable. This guards the
+        // optimization used by large UI kits with many drop shadows.
+        scene.rootNodes[0].children[0].effects = [.init(offsetY: 2, blur: 2)]
+        let drawableSize = CGSize(width: 640, height: 480)
+        let targetTexture = try makeOffscreenRenderTarget(device: device, size: drawableSize)
+
+        let frameCount = 30
+        var submittedFrames = 0
+        for frame in 0..<frameCount {
+            let viewport = CanvasViewport(
+                origin: Point2D(x: Double(frame * 24), y: Double(frame * 12)),
+                zoomScale: 0.75,
+                viewportSize: Size2D(width: 640, height: 480)
+            )
+            guard let commandBuffer = renderer.draw(
+                targetTexture: targetTexture,
+                drawableSize: drawableSize,
+                backingScale: 1,
+                viewport: viewport,
+                renderScene: scene
+            ) else {
+                #expect(Bool(false), "Metal renderer did not create a command buffer")
+                return
+            }
+            commandBuffer.commit()
+            commandBuffer.waitUntilCompleted()
+            if let error = commandBuffer.error {
+                print("[Benchmark] cached viewport GPU frame error: \(error)")
+            }
+            #expect(commandBuffer.status == .completed)
+            #expect(renderer.didUseStaticGPUScene)
+            submittedFrames += 1
+        }
+        print("[Benchmark] cached viewport GPU frames submitted: \(submittedFrames)")
+        #expect(submittedFrames == frameCount)
+    }
+
+    @MainActor
+    @Test(.enabled(if: ProcessInfo.processInfo.environment["LARKDRAW_BENCH_SKETCH_URL"] != nil, "Requires LARKDRAW_BENCH_SKETCH_URL")) func metalRendererSubmitsImportedSketchTextureScene() throws {
+        let sketchURL = try #require(benchmarkSketchURL())
+        guard let device = MTLCreateSystemDefaultDevice(),
+              let renderer = CanvasMetalRenderer(device: device) else {
+            print("[Benchmark] Metal device or renderer unavailable, skipping texture scene submission")
+            return
+        }
+
+        let imported = try SketchDocumentImporter.importDocument(from: sketchURL)
+        guard let page = imported.document.pages.first else {
+            #expect(Bool(false), "Imported Sketch document has no pages")
+            return
+        }
+        let scene = SceneBuilder().build(from: imported.document, pageID: page.id)
+        let drawableSize = CGSize(width: 900, height: 700)
+        let targetTexture = try makeOffscreenRenderTarget(device: device, size: drawableSize)
+
+        // The document can be attached after the Metal view is created. Verify
+        // that a scene captured before embedded fonts arrive is rebuilt afterward.
+        if let commandBuffer = renderer.draw(
+               targetTexture: targetTexture,
+               drawableSize: drawableSize,
+               backingScale: 1,
+               viewport: CanvasViewport(
+                   origin: Point2D(),
+                   zoomScale: 0.5,
+                   viewportSize: Size2D(width: 900, height: 700)
+               ),
+               renderScene: scene
+           ) {
+            commandBuffer.commit()
+            commandBuffer.waitUntilCompleted()
+        }
+        renderer.setEmbeddedFonts(imported.document.embeddedFonts)
+
+        for frame in 0..<30 {
+            let viewport = CanvasViewport(
+                origin: Point2D(x: Double(frame * 4), y: Double(frame * 2)),
+                zoomScale: 0.5,
+                viewportSize: Size2D(width: 900, height: 700)
+            )
+            guard let commandBuffer = renderer.draw(
+                targetTexture: targetTexture,
+                drawableSize: drawableSize,
+                backingScale: 1,
+                viewport: viewport,
+                renderScene: scene
+            ) else {
+                #expect(Bool(false), "Metal renderer did not create an imported Sketch command buffer")
+                return
+            }
+            commandBuffer.commit()
+            commandBuffer.waitUntilCompleted()
+            if let error = commandBuffer.error {
+                print("[Benchmark] imported Sketch GPU frame error: \(error)")
+            }
+            #expect(commandBuffer.status == .completed)
+        }
+    }
 }
+
 
 @MainActor
 @Test func metalRendererKeepsShapeGroupOwnedOpenPathStrokes() {
@@ -198,95 +353,6 @@ import Testing
     }
 }
 
-@MainActor
-@Test func metalRendererExportsSelectedNodeToOffscreenTexture() throws {
-    guard let device = MTLCreateSystemDefaultDevice() else {
-        print("[Benchmark] Metal device unavailable, skipping offscreen export validation")
-        return
-    }
-    guard let renderer = CanvasMetalRenderer(device: device) else {
-        #expect(Bool(false), "Metal renderer initialization failed")
-        return
-    }
-
-    let pageID = NodeID()
-    let nodeID = NodeID()
-    let document = DesignDocument(pages: [
-        DesignPage(id: pageID, rootLayers: [
-            DesignNode(
-                id: nodeID,
-                name: "Export Rectangle",
-                bounds: Rect2D(origin: Point2D(x: 12, y: 8), size: Size2D(width: 64, height: 32)),
-                fills: [FillStyle(color: .hex("#4F8CFF"))],
-                nodePayload: .rectangle(.init())
-            )
-        ])
-    ])
-    let scene = SceneBuilder().build(from: document, pageID: pageID)
-
-    let image = try #require(renderer.exportNodeImage(for: nodeID, in: scene, scale: 1))
-    #expect(image.width == 64)
-    #expect(image.height == 32)
-
-    let doubleScaleImage = try #require(renderer.exportNodeImage(for: nodeID, in: scene, scale: 2))
-    #expect(doubleScaleImage.width == 128)
-    #expect(doubleScaleImage.height == 64)
-}
-
-@MainActor
-@Test func metalRendererSubmitsCachedViewportFrames() throws {
-    guard let device = MTLCreateSystemDefaultDevice() else {
-        print("[Benchmark] Metal device unavailable, skipping cached viewport submission")
-        return
-    }
-    guard let renderer = CanvasMetalRenderer(device: device) else {
-        #expect(Bool(false), "Metal renderer initialization failed")
-        return
-    }
-
-    let fixture = makeSyntheticBenchmarkDocument(totalLeafNodes: 1200)
-    var scene = SceneBuilder().build(from: fixture.document, pageID: fixture.pageID)
-    // Exercise the non-flat renderer topology that Sketch imports use: an
-    // Artboard clip containing a ShapeGroup. Pan frames must still execute
-    // the compiled Metal command stream rather than re-walking these nodes.
-    scene.rootNodes[0].children[0].nodePayload = .group(.init(isSketchShapeGroup: true))
-    // Ordinary document-space shadows are also cacheable. This guards the
-    // optimization used by large UI kits with many drop shadows.
-    scene.rootNodes[0].children[0].effects = [.init(offsetY: 2, blur: 2)]
-    let drawableSize = CGSize(width: 640, height: 480)
-    let targetTexture = try makeOffscreenRenderTarget(device: device, size: drawableSize)
-
-    let frameCount = 30
-    var submittedFrames = 0
-    for frame in 0..<frameCount {
-        let viewport = CanvasViewport(
-            origin: Point2D(x: Double(frame * 24), y: Double(frame * 12)),
-            zoomScale: 0.75,
-            viewportSize: Size2D(width: 640, height: 480)
-        )
-        guard let commandBuffer = renderer.draw(
-            targetTexture: targetTexture,
-            drawableSize: drawableSize,
-            backingScale: 1,
-            viewport: viewport,
-            renderScene: scene
-        ) else {
-            #expect(Bool(false), "Metal renderer did not create a command buffer")
-            return
-        }
-        commandBuffer.commit()
-        commandBuffer.waitUntilCompleted()
-        if let error = commandBuffer.error {
-            print("[Benchmark] cached viewport GPU frame error: \(error)")
-        }
-        #expect(commandBuffer.status == .completed)
-        #expect(renderer.didUseStaticGPUScene)
-        submittedFrames += 1
-    }
-    print("[Benchmark] cached viewport GPU frames submitted: \(submittedFrames)")
-    #expect(submittedFrames == frameCount)
-}
-
 private func makeOffscreenRenderTarget(device: MTLDevice, size: CGSize) throws -> MTLTexture {
     let descriptor = MTLTextureDescriptor.texture2DDescriptor(
         pixelFormat: .bgra8Unorm,
@@ -297,67 +363,6 @@ private func makeOffscreenRenderTarget(device: MTLDevice, size: CGSize) throws -
     descriptor.storageMode = .private
     descriptor.usage = [.renderTarget]
     return try #require(device.makeTexture(descriptor: descriptor))
-}
-
-@MainActor
-@Test(.enabled(if: ProcessInfo.processInfo.environment["LARKDRAW_BENCH_SKETCH_URL"] != nil, "Requires LARKDRAW_BENCH_SKETCH_URL")) func metalRendererSubmitsImportedSketchTextureScene() throws {
-    let sketchURL = try #require(benchmarkSketchURL())
-    guard let device = MTLCreateSystemDefaultDevice(),
-          let renderer = CanvasMetalRenderer(device: device) else {
-        print("[Benchmark] Metal device or renderer unavailable, skipping texture scene submission")
-        return
-    }
-
-    let imported = try SketchDocumentImporter.importDocument(from: sketchURL)
-    guard let page = imported.document.pages.first else {
-        #expect(Bool(false), "Imported Sketch document has no pages")
-        return
-    }
-    let scene = SceneBuilder().build(from: imported.document, pageID: page.id)
-    let drawableSize = CGSize(width: 900, height: 700)
-    let targetTexture = try makeOffscreenRenderTarget(device: device, size: drawableSize)
-
-    // The document can be attached after the Metal view is created. Verify
-    // that a scene captured before embedded fonts arrive is rebuilt afterward.
-    if let commandBuffer = renderer.draw(
-           targetTexture: targetTexture,
-           drawableSize: drawableSize,
-           backingScale: 1,
-           viewport: CanvasViewport(
-               origin: Point2D(),
-               zoomScale: 0.5,
-               viewportSize: Size2D(width: 900, height: 700)
-           ),
-           renderScene: scene
-       ) {
-        commandBuffer.commit()
-        commandBuffer.waitUntilCompleted()
-    }
-    renderer.setEmbeddedFonts(imported.document.embeddedFonts)
-
-    for frame in 0..<30 {
-        let viewport = CanvasViewport(
-            origin: Point2D(x: Double(frame * 4), y: Double(frame * 2)),
-            zoomScale: 0.5,
-            viewportSize: Size2D(width: 900, height: 700)
-        )
-        guard let commandBuffer = renderer.draw(
-            targetTexture: targetTexture,
-            drawableSize: drawableSize,
-            backingScale: 1,
-            viewport: viewport,
-            renderScene: scene
-        ) else {
-            #expect(Bool(false), "Metal renderer did not create an imported Sketch command buffer")
-            return
-        }
-        commandBuffer.commit()
-        commandBuffer.waitUntilCompleted()
-        if let error = commandBuffer.error {
-            print("[Benchmark] imported Sketch GPU frame error: \(error)")
-        }
-        #expect(commandBuffer.status == .completed)
-    }
 }
 
 private struct BenchmarkDocumentFixture {
