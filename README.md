@@ -1,31 +1,51 @@
-# LarkDraw
+<div align="center">
+  <img src="Packaging/MacApp/Brand/larkdraw-app-icon.png" width="128" alt="LarkDraw app icon" />
+  <h1>LarkDraw</h1>
+  <p><strong>An independent Mac vector editor, recreating Sketch through human–AI collaboration.</strong><br />
+  A native workspace for vector ideas.</p>
+  <p>
+    <img src="https://img.shields.io/badge/platform-Apple%20Silicon-111827?style=flat-square" alt="Apple Silicon" />
+    <img src="https://img.shields.io/badge/macOS-13%2B-2563eb?style=flat-square" alt="macOS 13 or later" />
+    <img src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" alt="MIT license" />
+    <img src="https://img.shields.io/badge/distribution-source%20only-f59e0b?style=flat-square" alt="Source-only distribution" />
+  </p>
+  <p>
+    <a href="#features">Features</a> ·
+    <a href="#build-from-source">Build from source</a> ·
+    <a href="#development">Development</a> ·
+    <a href="#license">License</a>
+  </p>
+  <p><strong>English</strong> · <a href="README.zh.md">简体中文</a></p>
+</div>
 
-**An independent Mac vector editor, recreating Sketch through human–AI collaboration.**
+---
 
-LarkDraw is an open-source macOS vector design app developed through a
-conversational AI workflow. Its Metal-backed canvas supports importing Sketch
-documents.
+<p align="center">
+  <img src="docs/screenshots/first-light-workspace.jpg" alt="LarkDraw's native vector editing workspace" width="100%" />
+</p>
 
-**中文：** 一款独立的 Mac 矢量设计应用，通过人机协作复刻 Sketch。
+LarkDraw is an open-source macOS vector design app that recreates core Sketch workflows. It is developed through an iterative conversation between a human maker and AI. The Metal-backed canvas supports editable vector artwork and Sketch document import.
 
-## Interface preview
+LarkDraw is an independent project and is not affiliated with Sketch or its owner. Human–AI collaboration describes how the app is built. The app does not require an AI service to run.
 
-![LarkDraw editing the First Light vector design](docs/screenshots/first-light-workspace.jpg)
+## Features
+
+- Create and edit vector shapes, paths, text, and artboards in a native Mac app.
+- Adjust position, layout, fills, borders, and other visual properties in the inspector.
+- Import Sketch documents and continue working with their supported content.
+- Work on a Metal-backed canvas designed for local documents.
+
+Sketch document compatibility can vary with the features used in a source file.
 
 ## Build from source
 
-Requirements: macOS 13 or later and Xcode with Swift 6 support.
+**Requirements:** Apple silicon Mac, macOS 13 or later, and Xcode with Swift 6 support.
 
-The GitHub source build runs without App Sandbox by default. In Xcode, open
-`Packaging/Xcode/larkdraw.xcodeproj` and select the `larkdraw-direct` scheme.
-Its `Direct` configuration targets Apple Silicon and uses a separate Bundle ID
-(`com.larkdraw.visualeditormac.direct`). The separate `larkdraw` / `AppStore`
-configuration enables App Sandbox for the planned Mac App Store build. This
-repository does not publish a signed GitHub application binary.
+Clone the repository, then build the direct macOS app target:
 
-Build the app target from Terminal:
-
-```sh
+```bash
+git clone https://github.com/shijizhi/larkdraw.git
+cd larkdraw
 xcodebuild \
   -project Packaging/Xcode/larkdraw.xcodeproj \
   -scheme larkdraw-direct \
@@ -34,53 +54,26 @@ xcodebuild \
   CODE_SIGNING_ALLOWED=NO build
 ```
 
-The paid Mac App Store build uses the separate `larkdraw` scheme and `AppStore`
-configuration. It enables App Sandbox and is signed with the developer's
-Apple Distribution team. The GitHub source tree does not contain its
-credentials or publish that binary.
+You can also open `Packaging/Xcode/larkdraw.xcodeproj` in Xcode and select the `larkdraw-direct` scheme with the `Direct` configuration.
 
-GitHub releases are source-only snapshots with checksums and release notes.
-They are not signed or notarized installable macOS apps; the official paid app
-is intended to be distributed through the Mac App Store.
+The `Direct` configuration runs without App Sandbox by default. The GitHub repository distributes source code only and does not include a signed, ready-to-install app.
 
-For repeatable sandbox archives, local release checks and the account holder's
-signing/export steps, see [the submission guide](design/app-store-submission-guide.md).
-The release scripts require Python 3.9 or newer. Their checks do not replace
-App Store Connect validation or TestFlight acceptance.
+## Development
 
-## Release checks
+Run the Swift test suite with:
 
-On an Apple Silicon Mac, run `bash scripts/check-mac-release.sh` to run the
-portable tests, create a local sandbox archive and exercise its release gates.
-Each run writes a separate directory under `release-check-reports/`;
-`latest-run.txt` identifies the newest one. Reports include test inventory, xUnit
-results, checked execution/skip counts, the failed stage and exit code, and
-archive verification. Failed runs are retained and never automatically retried.
-The GitHub Actions workflow runs the same
-command on a fresh macOS runner and uploads only diagnostic reports, never an
-application binary. A local pass does not prove a hosted CI pass, distribution
-signing, Metal runtime acceptance or macOS 13 compatibility.
+```bash
+swift test
+```
 
-Third-party Sketch samples are optional private inputs and are not distributed.
-Their tests are explicitly skipped unless `LARKDRAW_SKETCH_FIXTURES` points to a
-directory containing their original relative filenames. Once enabled, a missing
-file fails the test. Run `LARKDRAW_SKETCH_FIXTURES=/path/to/samples swift test` to
-include them. Optional document benchmarks use `LARKDRAW_BENCH_SKETCH_URL`.
-The release check script disables both inputs to keep its test scope portable.
+On an Apple silicon Mac, the full local release checks can be run with:
+
+```bash
+bash scripts/check-mac-release.sh
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance, [SECURITY.md](SECURITY.md) for private vulnerability reporting, and [LICENSES.md](LICENSES.md) for third-party notices.
 
 ## License
 
-Original LarkDraw source code is licensed under MIT. This preserves the
-copyright holder's ability to sell an official App Store build, while also
-allowing recipients to build, use, and redistribute the source commercially.
-See [LICENSES.md](LICENSES.md) for the exact scope and third-party notices.
-See [CONTRIBUTING.md](CONTRIBUTING.md) for build, test, and contribution
-guidance, and [SECURITY.md](SECURITY.md) for private vulnerability reporting.
-
-The current source tree uses project-generated fill textures. Earlier private
-Git history contains removed Sketch assets and must not be published. Use
-`scripts/prepare-source-release.sh` to export a committed source snapshot
-without history into `.build/source-release/`, then initialize a new public
-repository from that snapshot. The release check rejects known private folders,
-Sketch document packages, build products, and common compiled binaries. Do not
-push this private repository's history.
+LarkDraw source code is licensed under the [MIT License](LICENSE), which permits use, modification, redistribution, and commercial use under its terms. The author may also offer an official paid version. See [LICENSES.md](LICENSES.md) for third-party notices.
