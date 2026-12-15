@@ -138,7 +138,9 @@ final class DocumentWindowController: NSWindowController, NSWindowDelegate {
         workspaceController.session.dispatcher.didExecuteTransaction = { [weak self] transactionName in
             guard let self else { return }
             self.undoManagerBox.registerUndo(withTarget: self) { target in
-                target.undoEditingAction()
+                MainActor.assumeIsolated {
+                    target.undoEditingAction()
+                }
             }
             self.undoManagerBox.setActionName(transactionName)
         }
@@ -354,7 +356,9 @@ final class DocumentWindowController: NSWindowController, NSWindowDelegate {
         guard session.dispatcher.canUndo else { return }
         try? session.dispatcher.undo()
         undoManagerBox.registerUndo(withTarget: self) { target in
-            target.redoEditingAction()
+            MainActor.assumeIsolated {
+                target.redoEditingAction()
+            }
         }
         undoManagerBox.setActionName(session.dispatcher.redoTitle ?? "Redo")
         session.objectWillChange.send()
@@ -364,7 +368,9 @@ final class DocumentWindowController: NSWindowController, NSWindowDelegate {
         guard session.dispatcher.canRedo else { return }
         try? session.dispatcher.redo()
         undoManagerBox.registerUndo(withTarget: self) { target in
-            target.undoEditingAction()
+            MainActor.assumeIsolated {
+                target.undoEditingAction()
+            }
         }
         undoManagerBox.setActionName(session.dispatcher.undoTitle ?? "Undo")
         session.objectWillChange.send()
