@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a reproducible problem in larkdraw.
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Please do not attach private Sketch documents. A small synthetic
+        example is safer and easier to investigate.
+  - type: input
+    id: version
+    attributes:
+      label: larkdraw version or commit
+      placeholder: "0.1.0 or commit hash"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest example and exact steps you can share.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant error or log output
+      description: Remove personal information, file paths, and document contents.
+    validations:
+      required: false

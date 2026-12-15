@@ -1,0 +1,12 @@
+{
+  "createdAt" : "2026-12-14T00:00:00Z",
+  "documentID" : "D0000000-0000-4000-8000-000000999999",
+  "format" : "com.larkdraw.document-package",
+  "generator" : {
+    "app" : "larkdraw",
+    "version" : "0.1.0"
+  },
+  "minimumReaderVersion" : 1,
+  "modifiedAt" : "2026-12-14T00:00:00Z",
+  "version" : 2
+}

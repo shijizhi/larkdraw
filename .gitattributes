@@ -1,0 +1,14 @@
+# Keep private release planning and machine-specific runtime evidence out of
+# source archives used to create the public GitHub snapshot.
+/design/app-review-notes.md export-ignore
+/design/app-store-listing-draft.md export-ignore
+/design/app-store-support-page-draft.md export-ignore
+/design/component-library-file-access.md export-ignore
+/design/crash-recovery-validation.md export-ignore
+/design/document-package-transactions.md export-ignore
+/design/file-access-cross-directory-validation.md export-ignore
+/design/file-access-validation.md export-ignore
+/design/mac-app-store-release-plan.md export-ignore
+/design/release-test-anomalies.md export-ignore
+/design/release-test-diagnostics.md export-ignore
+/design/review-example-validation.md export-ignore

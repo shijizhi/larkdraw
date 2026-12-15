@@ -1,0 +1,21 @@
+# Swift Package Manager
+.build/
+release-check-reports/
+.swiftpm/
+Package.resolved
+
+# Xcode user and derived data
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Local tooling and editor files
+.codex/
+.agents/
+.vscode/
+.idea/
+*.swp
+*.swo

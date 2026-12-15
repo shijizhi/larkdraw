@@ -1,0 +1,54 @@
+larkdraw Privacy Policy
+Effective date: December 14, 2026
+
+English
+
+larkdraw is a local macOS design editor. It does not require an account and does not send your design documents, Sketch files, images, fonts, or other document content to the developer.
+
+Information handled on your Mac
+- Documents and assets you choose to open, import, save, or export are processed locally. Files are written only to locations you choose or to larkdraw's local application data for recovery and library features.
+- larkdraw keeps a local list of up to 12 recently opened document locations, along with access bookmarks where macOS requires them.
+- larkdraw stores local recovery data for editing sessions. Recovery data is cleared after a document is successfully saved and closed, or when you explicitly discard it. Failed saves and interrupted sessions may retain recovery data until you resolve or discard it.
+- Libraries you add are stored as local copies with catalog records. Removing a library in the app removes its catalog entry; installed copies, including previous imported versions, may remain in local application data.
+- Temporary import and save-preparation files are removed when normal processing finishes. An interrupted operation may leave temporary files.
+
+Network and sharing
+The app does not include an account service, advertising, analytics, crash-reporting, or telemetry service. It does not transmit this information to larkdraw or third parties. If you choose to share a document using another app or service, that sharing is governed by that app or service's terms and privacy policy.
+
+Your choices and deletion
+You choose which files to open and where to save or export them. You can remove recent-document entries and library catalog entries from within larkdraw. macOS also maintains a system recent-file list. File > Open Recent > Clear Menu clears both recent lists; removing one in-app entry or deleting the application-data folder alone does not clear the system list.
+
+To remove the remaining local recovery, recent-document, and installed-library data, quit larkdraw first, then remove its local application-data folder:
+- Mac App Store sandbox edition: `~/Library/Containers/com.larkdraw.visualeditormac/Data/Library/Application Support/larkdraw/`.
+- Local unsandboxed source edition: `~/Library/Application Support/larkdraw/`.
+Removing this local data also removes recovery copies and installed libraries; keep any recovery copy you still need before doing so. It does not delete documents you saved elsewhere.
+
+Changes and contact
+If larkdraw's data practices change, this policy will be updated before the change is released. For privacy questions, use the support contact published on the larkdraw App Store product page.
+
+简体中文
+
+生效日期：2026 年 12 月 14 日
+
+larkdraw 是一款在本机运行的 macOS 设计工具，无需创建账户。应用不会将你的设计文档、Sketch 文件、图片、字体或其他文档内容发送给开发者。
+
+在 Mac 本机处理的信息
+- 你选择打开、导入、保存或导出的文档和素材均在本机处理。文件只会写入你选择的位置，或写入 larkdraw 为恢复和素材库功能使用的本机应用数据目录。
+- larkdraw 在本机保存最多 12 条最近打开的文档位置；macOS 要求时会同时保存文件访问书签。
+- larkdraw 会为编辑会话保存本机恢复数据。文档成功存储并关闭，或你明确放弃恢复数据后，会清理对应记录；保存失败或会话中断时，恢复数据可能保留，直到你处理或放弃它。
+- 你添加的组件库会保存为本机副本和目录记录。在应用内移除组件库只会移除目录记录；已安装副本（包括历史导入版本）可能继续保存在本机应用数据中。
+- 导入与保存准备产生的临时文件会在正常处理结束后清理；操作中断时可能留下临时文件。
+
+网络与分享
+应用不包含账户服务、广告、分析、崩溃上报或遥测服务，也不会向 larkdraw 或第三方传输上述信息。如果你通过其他应用或服务分享文档，该分享行为受相应应用或服务的条款和隐私政策约束。
+
+你的选择与删除方式
+你决定打开哪些文件，以及将文档保存或导出到哪里。你可以在 larkdraw 中移除最近文档记录和组件库目录记录。macOS 也会保存系统最近文件列表。使用 File > Open Recent > Clear Menu 可清空应用与系统的最近列表；只移除一条应用内记录，或只删除应用数据文件夹，并不会清空系统列表。
+
+若要删除剩余的本机恢复、最近文档和已安装组件库数据，请先退出 larkdraw，再移除对应的本机应用数据文件夹：
+- Mac App Store 沙盒版：`~/Library/Containers/com.larkdraw.visualeditormac/Data/Library/Application Support/larkdraw/`。
+- 本地非沙盒源码版：`~/Library/Application Support/larkdraw/`。
+移除本机应用数据也会移除恢复副本与已安装组件库，请先保留仍需要的恢复副本。此操作不会删除你保存在其他位置的文档。
+
+政策更新与联系
+如果 larkdraw 的数据处理方式发生变化，我们会在发布变更前更新本政策。隐私问题请使用 larkdraw App Store 产品页面公布的支持联系方式。

@@ -1,0 +1,4123 @@
+{
+  "document" : {
+    "documentSettings" : {
+      "colorVariables" : [
+
+      ],
+      "pageBackgroundColor" : "#FFFFFF"
+    },
+    "embeddedFonts" : [
+
+    ],
+    "metadata" : {
+      "createdAt" : "2026-12-14T00:00:00Z",
+      "modifiedAt" : "2026-12-14T00:00:00Z",
+      "name" : "First Light"
+    },
+    "pages" : [
+      {
+        "id" : {
+          "rawValue" : "D0000000-0000-4000-8000-000000000028"
+        },
+        "name" : "First Light",
+        "pageSettings" : {
+          "size" : {
+            "height" : 1024,
+            "width" : 1440
+          }
+        },
+        "rootLayers" : [
+          {
+            "blendMode" : "normal",
+            "bounds" : {
+              "origin" : {
+                "x" : 0,
+                "y" : 0
+              },
+              "size" : {
+                "height" : 760,
+                "width" : 640
+              }
+            },
+            "children" : [
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "size" : {
+                    "height" : 760,
+                    "width" : 640
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#155EEF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000030"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Background",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 0,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 48,
+                    "y" : 44
+                  },
+                  "size" : {
+                    "height" : 28,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#D8E5FF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000001"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Edition",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "larkdraw \/ 01",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 18,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 48,
+                    "y" : 112
+                  },
+                  "size" : {
+                    "height" : 160,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#FFFFFF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000002"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Headline",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "Make space\nfor ideas.",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue-Bold",
+                      "fontSize" : 66,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 48,
+                    "y" : 294
+                  },
+                  "size" : {
+                    "height" : 32,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#E5EDFF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000003"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Introduction",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "A native workspace for vector ideas.",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 21,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 292,
+                    "y" : 390
+                  },
+                  "size" : {
+                    "height" : 228,
+                    "width" : 260
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#D8E5FF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000004"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Rounded tile",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 36,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 328,
+                    "y" : 432
+                  },
+                  "size" : {
+                    "height" : 18,
+                    "width" : 180
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#FFFFFF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000005"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Light stripe",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 9,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 328,
+                    "y" : 470
+                  },
+                  "size" : {
+                    "height" : 18,
+                    "width" : 134
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#92B5FF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000006"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Blue stripe",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 9,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 328,
+                    "y" : 546
+                  },
+                  "size" : {
+                    "height" : 36,
+                    "width" : 56
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#155EEF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000007"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Small accent",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 18,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 70,
+                    "y" : 370
+                  },
+                  "size" : {
+                    "height" : 250,
+                    "width" : 250
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "rgba" : {
+                        "_0" : 1,
+                        "_1" : 1,
+                        "_2" : 1,
+                        "_3" : 1
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#B9F9E1"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#5BE0B2"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 1,
+                      "toY" : 1
+                    },
+                    "kind" : "linearGradient",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000008"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Mint gradient circle",
+                "nodePayload" : {
+                  "ellipse" : {
+                    "_0" : {
+
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 48,
+                    "y" : 684
+                  },
+                  "size" : {
+                    "height" : 1,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#80A7FA"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000009"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Footer rule",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 0,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 48,
+                    "y" : 704
+                  },
+                  "size" : {
+                    "height" : 26,
+                    "width" : 260
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#E5EDFF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000010"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Footer left",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "VECTOR \/ EDITABLE",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 16,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 326,
+                    "y" : 704
+                  },
+                  "size" : {
+                    "height" : 26,
+                    "width" : 270
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#E5EDFF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000011"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Footer right",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "Local files. Your workflow.",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 16,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000029"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              }
+            ],
+            "effects" : [
+
+            ],
+            "exportSettings" : [
+              {
+                "enabled" : true,
+                "format" : "png",
+                "scale" : 1,
+                "suffix" : ""
+              },
+              {
+                "enabled" : true,
+                "format" : "svg",
+                "scale" : 1,
+                "suffix" : ""
+              },
+              {
+                "enabled" : true,
+                "format" : "pdf",
+                "scale" : 1,
+                "suffix" : ""
+              }
+            ],
+            "fills" : [
+
+            ],
+            "id" : {
+              "rawValue" : "D0000000-0000-4000-8000-000000000029"
+            },
+            "ignoresStackLayout" : false,
+            "isMask" : false,
+            "layoutHeightSizing" : "fixed",
+            "layoutWidthSizing" : "fixed",
+            "locked" : false,
+            "lockedProportions" : false,
+            "name" : "01 — Make space",
+            "nodePayload" : {
+              "artboard" : {
+                "_0" : {
+                  "backgroundColor" : "#155EEF",
+                  "backgroundEnabled" : false,
+                  "clipsContent" : true
+                }
+              }
+            },
+            "opacity" : 1,
+            "preservesSpaceWhenHidden" : false,
+            "strokes" : [
+
+            ],
+            "transform" : {
+              "rotation" : 0,
+              "scale" : {
+                "height" : 1,
+                "width" : 1
+              },
+              "skew" : {
+                "x" : 0,
+                "y" : 0
+              },
+              "translation" : {
+                "x" : 0,
+                "y" : 0
+              }
+            },
+            "visibility" : true
+          },
+          {
+            "blendMode" : "normal",
+            "bounds" : {
+              "origin" : {
+                "x" : 688,
+                "y" : 0
+              },
+              "size" : {
+                "height" : 760,
+                "width" : 640
+              }
+            },
+            "children" : [
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 688,
+                    "y" : 0
+                  },
+                  "size" : {
+                    "height" : 760,
+                    "width" : 640
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#F3F5F9"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000032"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Background",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 0,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 736,
+                    "y" : 44
+                  },
+                  "size" : {
+                    "height" : 28,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#58677F"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000012"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Edition",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "larkdraw \/ 02",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 18,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 736,
+                    "y" : 116
+                  },
+                  "size" : {
+                    "height" : 148,
+                    "width" : 552
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#152034"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000013"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Headline",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "Small details.\nClear decisions.",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue-Bold",
+                      "fontSize" : 56,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 736,
+                    "y" : 294
+                  },
+                  "size" : {
+                    "height" : 32,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#58677F"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000014"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Introduction",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "A simple component study.",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 21,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 736,
+                    "y" : 360
+                  },
+                  "size" : {
+                    "height" : 274,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#FFFFFF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000015"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Component card",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 30,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 768,
+                    "y" : 392
+                  },
+                  "size" : {
+                    "height" : 26,
+                    "width" : 480
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#58677F"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000016"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Palette label",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "PROJECT PALETTE",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 16,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 768,
+                    "y" : 438
+                  },
+                  "size" : {
+                    "height" : 56,
+                    "width" : 56
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#155EEF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000017"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Swatch 1",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 16,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 844,
+                    "y" : 438
+                  },
+                  "size" : {
+                    "height" : 56,
+                    "width" : 56
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#92B5FF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000018"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Swatch 2",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 16,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 920,
+                    "y" : 438
+                  },
+                  "size" : {
+                    "height" : 56,
+                    "width" : 56
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#B9F9E1"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000019"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Swatch 3",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 16,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 996,
+                    "y" : 438
+                  },
+                  "size" : {
+                    "height" : 56,
+                    "width" : 56
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#F3C984"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000020"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Swatch 4",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 16,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 1072,
+                    "y" : 438
+                  },
+                  "size" : {
+                    "height" : 56,
+                    "width" : 56
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#152034"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000021"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Swatch 5",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 16,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 1148,
+                    "y" : 438
+                  },
+                  "size" : {
+                    "height" : 56,
+                    "width" : 56
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#E5EAF2"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000022"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Swatch 6",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 16,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 768,
+                    "y" : 538
+                  },
+                  "size" : {
+                    "height" : 56,
+                    "width" : 212
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#155EEF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000023"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Primary button",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 28,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 791,
+                    "y" : 554
+                  },
+                  "size" : {
+                    "height" : 28,
+                    "width" : 180
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#FFFFFF"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000024"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Button label",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "Create something",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue-Bold",
+                      "fontSize" : 18,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 1014,
+                    "y" : 554
+                  },
+                  "size" : {
+                    "height" : 28,
+                    "width" : 220
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#58677F"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000025"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Component note",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "Shape + type",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 18,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 736,
+                    "y" : 684
+                  },
+                  "size" : {
+                    "height" : 1,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#DDE3ED"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000026"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Footer rule",
+                "nodePayload" : {
+                  "rectangle" : {
+                    "_0" : {
+                      "cornerMode" : "uniform",
+                      "cornerRadii" : {
+                        "bottomLeft" : 0,
+                        "bottomRight" : 0,
+                        "topLeft" : 0,
+                        "topRight" : 0
+                      },
+                      "cornerRadius" : 0,
+                      "cornerSmoothing" : 0.6,
+                      "cornerStyle" : "rounded",
+                      "usesMaxCornerRadius" : false
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              },
+              {
+                "blendMode" : "normal",
+                "bounds" : {
+                  "origin" : {
+                    "x" : 736,
+                    "y" : 704
+                  },
+                  "size" : {
+                    "height" : 26,
+                    "width" : 544
+                  }
+                },
+                "children" : [
+
+                ],
+                "effects" : [
+
+                ],
+                "exportSettings" : [
+
+                ],
+                "fills" : [
+                  {
+                    "blendMode" : "normal",
+                    "color" : {
+                      "hex" : {
+                        "_0" : "#58677F"
+                      }
+                    },
+                    "enabled" : true,
+                    "gradient" : {
+                      "angle" : 0,
+                      "centerX" : 0.5,
+                      "centerY" : 0.5,
+                      "ellipseLength" : 1,
+                      "fromX" : 0.5,
+                      "fromY" : 0,
+                      "radius" : 0.7,
+                      "stops" : [
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#FFFFFF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 0
+                        },
+                        {
+                          "color" : {
+                            "hex" : {
+                              "_0" : "#0A84FF"
+                            }
+                          },
+                          "opacity" : 1,
+                          "position" : 1
+                        }
+                      ],
+                      "toX" : 0.5,
+                      "toY" : 1
+                    },
+                    "kind" : "solid",
+                    "opacity" : 1,
+                    "pattern" : {
+                      "angle" : 0,
+                      "backgroundColor" : {
+                        "hex" : {
+                          "_0" : "#FFFFFF"
+                        }
+                      },
+                      "backgroundOpacity" : 1,
+                      "foregroundColor" : {
+                        "hex" : {
+                          "_0" : "#111827"
+                        }
+                      },
+                      "foregroundOpacity" : 0.18,
+                      "kind" : "checkerboard",
+                      "scale" : 16
+                    }
+                  }
+                ],
+                "id" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000027"
+                },
+                "ignoresStackLayout" : false,
+                "isMask" : false,
+                "layoutHeightSizing" : "fixed",
+                "layoutWidthSizing" : "fixed",
+                "locked" : false,
+                "lockedProportions" : false,
+                "name" : "Footer",
+                "nodePayload" : {
+                  "text" : {
+                    "_0" : {
+                      "colorRuns" : [
+
+                      ],
+                      "content" : "FILL  \/  SHAPE  \/  TYPE",
+                      "fontFeatures" : [
+
+                      ],
+                      "fontName" : "HelveticaNeue",
+                      "fontSize" : 16,
+                      "fontWeight" : 0,
+                      "horizontalAlignment" : "left",
+                      "isFixedWidth" : true,
+                      "kerning" : 0,
+                      "lineSpacing" : 0,
+                      "verticalAlignment" : "top"
+                    }
+                  }
+                },
+                "opacity" : 1,
+                "parentID" : {
+                  "rawValue" : "D0000000-0000-4000-8000-000000000031"
+                },
+                "preservesSpaceWhenHidden" : false,
+                "strokes" : [
+
+                ],
+                "transform" : {
+                  "rotation" : 0,
+                  "scale" : {
+                    "height" : 1,
+                    "width" : 1
+                  },
+                  "skew" : {
+                    "x" : 0,
+                    "y" : 0
+                  },
+                  "translation" : {
+                    "x" : 0,
+                    "y" : 0
+                  }
+                },
+                "visibility" : true
+              }
+            ],
+            "effects" : [
+
+            ],
+            "exportSettings" : [
+              {
+                "enabled" : true,
+                "format" : "png",
+                "scale" : 1,
+                "suffix" : ""
+              },
+              {
+                "enabled" : true,
+                "format" : "svg",
+                "scale" : 1,
+                "suffix" : ""
+              },
+              {
+                "enabled" : true,
+                "format" : "pdf",
+                "scale" : 1,
+                "suffix" : ""
+              }
+            ],
+            "fills" : [
+
+            ],
+            "id" : {
+              "rawValue" : "D0000000-0000-4000-8000-000000000031"
+            },
+            "ignoresStackLayout" : false,
+            "isMask" : false,
+            "layoutHeightSizing" : "fixed",
+            "layoutWidthSizing" : "fixed",
+            "locked" : false,
+            "lockedProportions" : false,
+            "name" : "02 — Component study",
+            "nodePayload" : {
+              "artboard" : {
+                "_0" : {
+                  "backgroundColor" : "#F3F5F9",
+                  "backgroundEnabled" : false,
+                  "clipsContent" : true
+                }
+              }
+            },
+            "opacity" : 1,
+            "preservesSpaceWhenHidden" : false,
+            "strokes" : [
+
+            ],
+            "transform" : {
+              "rotation" : 0,
+              "scale" : {
+                "height" : 1,
+                "width" : 1
+              },
+              "skew" : {
+                "x" : 0,
+                "y" : 0
+              },
+              "translation" : {
+                "x" : 0,
+                "y" : 0
+              }
+            },
+            "visibility" : true
+          }
+        ]
+      }
+    ]
+  }
+}

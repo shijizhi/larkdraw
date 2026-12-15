@@ -1,0 +1,190 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* VisualEditorMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* VisualEditorMain.swift */; };
+		A10000000000000000000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* AppDelegate.swift */; };
+		A10000000000000000000003 /* DocumentWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* DocumentWindowController.swift */; };
+		A10000000000000000000004 /* EditorWorkspaceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* EditorWorkspaceViewController.swift */; };
+		A10000000000000000000005 /* PreferencesWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* PreferencesWindowController.swift */; };
+		A10000000000000000000006 /* WelcomeWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* WelcomeWindowController.swift */; };
+		A10000000000000000000007 /* PrivacyPolicyWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* PrivacyPolicyWindowController.swift */; };
+		A10000000000000000000021 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* PrivacyInfo.xcprivacy */; };
+		A10000000000000000000022 /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000022 /* ThirdPartyNotices.txt */; };
+		A10000000000000000000023 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000023 /* LICENSE */; };
+		A10000000000000000000024 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000024 /* Assets.xcassets */; };
+		A10000000000000000000025 /* PrivacyPolicy.txt in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000025 /* PrivacyPolicy.txt */; };
+		A10000000000000000000026 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000026 /* Localizable.strings */; };
+		A10000000000000000000011 /* EditorCore in Frameworks */ = {isa = PBXBuildFile; productRef = C10000000000000000000001 /* EditorCore */; };
+		A10000000000000000000012 /* EditorCommands in Frameworks */ = {isa = PBXBuildFile; productRef = C10000000000000000000002 /* EditorCommands */; };
+		A10000000000000000000013 /* EditorInteraction in Frameworks */ = {isa = PBXBuildFile; productRef = C10000000000000000000003 /* EditorInteraction */; };
+		A10000000000000000000014 /* MetalCanvas in Frameworks */ = {isa = PBXBuildFile; productRef = C10000000000000000000004 /* MetalCanvas */; };
+		A10000000000000000000015 /* DocumentIO in Frameworks */ = {isa = PBXBuildFile; productRef = C10000000000000000000005 /* DocumentIO */; };
+		A10000000000000000000016 /* ImportExport in Frameworks */ = {isa = PBXBuildFile; productRef = C10000000000000000000006 /* ImportExport */; };
+		A10000000000000000000017 /* ComponentLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = C10000000000000000000007 /* ComponentLibrary */; };
+		A10000000000000000000018 /* EditorUI in Frameworks */ = {isa = PBXBuildFile; productRef = C10000000000000000000008 /* EditorUI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* VisualEditorMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ../../Sources/VisualEditorMac/VisualEditorMain.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ../../Sources/VisualEditorMac/App/AppDelegate.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* DocumentWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ../../Sources/VisualEditorMac/Window/DocumentWindowController.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* EditorWorkspaceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ../../Sources/VisualEditorMac/Window/EditorWorkspaceViewController.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* PreferencesWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ../../Sources/VisualEditorMac/Window/PreferencesWindowController.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* WelcomeWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ../../Sources/VisualEditorMac/Window/WelcomeWindowController.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* PrivacyPolicyWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ../../Sources/VisualEditorMac/Window/PrivacyPolicyWindowController.swift; sourceTree = "<group>"; };
+		B10000000000000000000010 /* larkdraw.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = larkdraw.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000021 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = ../../Packaging/MacApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B10000000000000000000022 /* ThirdPartyNotices.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ../../Packaging/MacApp/ThirdPartyNotices.txt; sourceTree = "<group>"; };
+		B10000000000000000000023 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = ../../LICENSE; sourceTree = "<group>"; };
+		B10000000000000000000024 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = ../../Packaging/MacApp/Assets.xcassets; sourceTree = "<group>"; };
+		B10000000000000000000025 /* PrivacyPolicy.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ../../Packaging/MacApp/PrivacyPolicy.txt; sourceTree = "<group>"; };
+		B10000000000000000000026 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = ../../Packaging/MacApp/en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B10000000000000000000027 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = ../../Packaging/MacApp/zh-Hans.lproj/Localizable.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
+			A10000000000000000000011 /* EditorCore in Frameworks */,
+			A10000000000000000000012 /* EditorCommands in Frameworks */,
+			A10000000000000000000013 /* EditorInteraction in Frameworks */,
+			A10000000000000000000014 /* MetalCanvas in Frameworks */,
+			A10000000000000000000015 /* DocumentIO in Frameworks */,
+			A10000000000000000000016 /* ImportExport in Frameworks */,
+			A10000000000000000000017 /* ComponentLibrary in Frameworks */,
+			A10000000000000000000018 /* EditorUI in Frameworks */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C10000000000000000000026 /* Localizable.strings */ = {isa = PBXVariantGroup; children = (B10000000000000000000026 /* en */, B10000000000000000000027 /* zh-Hans */,); name = Localizable.strings; sourceTree = "<group>"; };
+		E10000000000000000000001 = {isa = PBXGroup; children = (E10000000000000000000002 /* Sources */, B10000000000000000000010 /* larkdraw.app */, B10000000000000000000021 /* PrivacyInfo.xcprivacy */, B10000000000000000000022 /* ThirdPartyNotices.txt */, B10000000000000000000023 /* LICENSE */, B10000000000000000000024 /* Assets.xcassets */, B10000000000000000000025 /* PrivacyPolicy.txt */, C10000000000000000000026 /* Localizable.strings */,); sourceTree = "<group>"; };
+		E10000000000000000000002 /* Sources */ = {isa = PBXGroup; children = (
+			B10000000000000000000001 /* VisualEditorMain.swift */,
+			B10000000000000000000002 /* AppDelegate.swift */,
+			B10000000000000000000003 /* DocumentWindowController.swift */,
+			B10000000000000000000004 /* EditorWorkspaceViewController.swift */,
+			B10000000000000000000005 /* PreferencesWindowController.swift */,
+			B10000000000000000000006 /* WelcomeWindowController.swift */,
+			B10000000000000000000007 /* PrivacyPolicyWindowController.swift */,
+		); name = Sources; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10000000000000000000001 /* larkdraw */ = {isa = PBXNativeTarget; buildConfigurationList = G10000000000000000000002 /* Build configuration list for PBXNativeTarget "larkdraw" */; buildPhases = (H10000000000000000000001 /* Sources */, D10000000000000000000001 /* Frameworks */, K10000000000000000000001 /* Resources */,); buildRules = (); dependencies = (); name = larkdraw; packageProductDependencies = (
+			C10000000000000000000001 /* EditorCore */, C10000000000000000000002 /* EditorCommands */, C10000000000000000000003 /* EditorInteraction */, C10000000000000000000004 /* MetalCanvas */, C10000000000000000000005 /* DocumentIO */, C10000000000000000000006 /* ImportExport */, C10000000000000000000007 /* ComponentLibrary */, C10000000000000000000008 /* EditorUI */,
+		); productName = larkdraw; productReference = B10000000000000000000010 /* larkdraw.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		I10000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2700; TargetAttributes = {F10000000000000000000001 = {CreatedOnToolsVersion = 27.0; }; }; }; buildConfigurationList = G10000000000000000000001 /* Build configuration list for PBXProject "larkdraw" */; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, zh-Hans,); mainGroup = E10000000000000000000001; packageReferences = (J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */,); productRefGroup = E10000000000000000000002 /* Sources */; projectDirPath = ""; projectRoot = ""; targets = (F10000000000000000000001 /* larkdraw */,); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		K10000000000000000000001 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000021 /* PrivacyInfo.xcprivacy in Resources */, A10000000000000000000022 /* ThirdPartyNotices.txt in Resources */, A10000000000000000000023 /* LICENSE in Resources */, A10000000000000000000024 /* Assets.xcassets in Resources */, A10000000000000000000025 /* PrivacyPolicy.txt in Resources */, A10000000000000000000026 /* Localizable.strings in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		H10000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+			A10000000000000000000001 /* VisualEditorMain.swift in Sources */,
+			A10000000000000000000002 /* AppDelegate.swift in Sources */,
+			A10000000000000000000003 /* DocumentWindowController.swift in Sources */,
+			A10000000000000000000004 /* EditorWorkspaceViewController.swift in Sources */,
+			A10000000000000000000005 /* PreferencesWindowController.swift in Sources */,
+			A10000000000000000000006 /* WelcomeWindowController.swift in Sources */,
+			A10000000000000000000007 /* PrivacyPolicyWindowController.swift in Sources */,
+		); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		L10000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; MACOSX_DEPLOYMENT_TARGET = 13.0; SWIFT_VERSION = 6.0; }; name = Debug; };
+		L10000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; MACOSX_DEPLOYMENT_TARGET = 13.0; SWIFT_VERSION = 6.0; }; name = Release; };
+		L10000000000000000000003 /* AppStore */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; MACOSX_DEPLOYMENT_TARGET = 13.0; SWIFT_VERSION = 6.0; }; name = AppStore; };
+		L10000000000000000000004 /* Direct */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; MACOSX_DEPLOYMENT_TARGET = 13.0; SWIFT_VERSION = 6.0; }; name = Direct; };
+		M10000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			CODE_SIGN_ENTITLEMENTS = ../../Packaging/MacApp/larkdraw.entitlements;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CODE_SIGN_IDENTITY = "-";
+			CODE_SIGN_STYLE = Manual;
+			ENABLE_APP_SANDBOX = YES;
+			GENERATE_INFOPLIST_FILE = NO;
+			INFOPLIST_FILE = ../../Packaging/MacApp/Info.plist;
+			MACOSX_DEPLOYMENT_TARGET = 13.0;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 0.1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.larkdraw.visualeditormac;
+			PRODUCT_NAME = larkdraw;
+			SWIFT_VERSION = 6.0;
+		}; name = Debug; };
+		M10000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			CODE_SIGN_ENTITLEMENTS = ../../Packaging/MacApp/larkdraw.entitlements;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CODE_SIGN_IDENTITY = "-";
+			CODE_SIGN_STYLE = Manual;
+			ENABLE_APP_SANDBOX = YES;
+			GENERATE_INFOPLIST_FILE = NO;
+			INFOPLIST_FILE = ../../Packaging/MacApp/Info.plist;
+			MACOSX_DEPLOYMENT_TARGET = 13.0;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 0.1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.larkdraw.visualeditormac;
+			PRODUCT_NAME = larkdraw;
+			SWIFT_VERSION = 6.0;
+		}; name = Release; };
+		M10000000000000000000003 /* AppStore */ = {isa = XCBuildConfiguration; buildSettings = {
+			CODE_SIGN_ENTITLEMENTS = ../../Packaging/MacApp/larkdraw.entitlements;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CODE_SIGN_STYLE = Automatic;
+			ENABLE_APP_SANDBOX = YES;
+			GENERATE_INFOPLIST_FILE = NO;
+			INFOPLIST_FILE = ../../Packaging/MacApp/Info.plist;
+			MACOSX_DEPLOYMENT_TARGET = 13.0;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 0.1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.larkdraw.visualeditormac;
+			PRODUCT_NAME = larkdraw;
+			SWIFT_VERSION = 6.0;
+		}; name = AppStore; };
+		M10000000000000000000004 /* Direct */ = {isa = XCBuildConfiguration; buildSettings = {
+			ARCHS = arm64;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CODE_SIGNING_ALLOWED = NO;
+			ENABLE_APP_SANDBOX = NO;
+			GENERATE_INFOPLIST_FILE = NO;
+			INFOPLIST_FILE = ../../Packaging/MacApp/Info.plist;
+			MACOSX_DEPLOYMENT_TARGET = 13.0;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 0.1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.larkdraw.visualeditormac.direct;
+			PRODUCT_NAME = larkdraw;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DIRECT_DISTRIBUTION";
+			SWIFT_VERSION = 6.0;
+		}; name = Direct; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G10000000000000000000001 /* Build configuration list for PBXProject "larkdraw" */ = {isa = XCConfigurationList; buildConfigurations = (L10000000000000000000001 /* Debug */, L10000000000000000000002 /* Release */, L10000000000000000000003 /* AppStore */, L10000000000000000000004 /* Direct */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		G10000000000000000000002 /* Build configuration list for PBXNativeTarget "larkdraw" */ = {isa = XCConfigurationList; buildConfigurations = (M10000000000000000000001 /* Debug */, M10000000000000000000002 /* Release */, M10000000000000000000003 /* AppStore */, M10000000000000000000004 /* Direct */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */ = {isa = XCLocalSwiftPackageReference; relativePath = ../..; };
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C10000000000000000000001 /* EditorCore */ = {isa = XCSwiftPackageProductDependency; package = J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */; productName = EditorCore; };
+		C10000000000000000000002 /* EditorCommands */ = {isa = XCSwiftPackageProductDependency; package = J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */; productName = EditorCommands; };
+		C10000000000000000000003 /* EditorInteraction */ = {isa = XCSwiftPackageProductDependency; package = J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */; productName = EditorInteraction; };
+		C10000000000000000000004 /* MetalCanvas */ = {isa = XCSwiftPackageProductDependency; package = J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */; productName = MetalCanvas; };
+		C10000000000000000000005 /* DocumentIO */ = {isa = XCSwiftPackageProductDependency; package = J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */; productName = DocumentIO; };
+		C10000000000000000000006 /* ImportExport */ = {isa = XCSwiftPackageProductDependency; package = J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */; productName = ImportExport; };
+		C10000000000000000000007 /* ComponentLibrary */ = {isa = XCSwiftPackageProductDependency; package = J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */; productName = ComponentLibrary; };
+		C10000000000000000000008 /* EditorUI */ = {isa = XCSwiftPackageProductDependency; package = J10000000000000000000001 /* XCLocalSwiftPackageReference "../.." */; productName = EditorUI; };
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = I10000000000000000000001 /* Project object */;
+}
