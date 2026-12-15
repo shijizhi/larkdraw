@@ -1,16 +1,16 @@
-# larkdraw
+# LarkDraw
 
-**Sketch, recreated for Mac through human–AI collaboration.**
+**An independent Mac vector editor, recreating Sketch through human–AI collaboration.**
 
-larkdraw is an open-source macOS vector design app developed through a
+LarkDraw is an open-source macOS vector design app developed through a
 conversational AI workflow. Its Metal-backed canvas supports importing Sketch
 documents.
 
-**中文：** 通过人机协作，在 Mac 上复刻 Sketch 的开源矢量设计软件。
+**中文：** 一款独立的 Mac 矢量设计应用，通过人机协作复刻 Sketch。
 
 ## Interface preview
 
-![larkdraw editing the First Light vector design](docs/screenshots/first-light-workspace.jpg)
+![LarkDraw editing the First Light vector design](docs/screenshots/first-light-workspace.jpg)
 
 ## Build from source
 
@@ -70,7 +70,7 @@ The release check script disables both inputs to keep its test scope portable.
 
 ## License
 
-Original larkdraw source code is licensed under MIT. This preserves the
+Original LarkDraw source code is licensed under MIT. This preserves the
 copyright holder's ability to sell an official App Store build, while also
 allowing recipients to build, use, and redistribute the source commercially.
 See [LICENSES.md](LICENSES.md) for the exact scope and third-party notices.
