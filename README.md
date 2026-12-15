@@ -1,12 +1,12 @@
 # larkdraw
 
-**An open-source, vibe-coded Sketch clone for Mac.**
+**Sketch, recreated for Mac through human–AI collaboration.**
 
-larkdraw is a native macOS vector design app built through Vibe Coding as an
-open-source recreation of Sketch. It has a Metal-backed canvas and supports
-importing Sketch documents.
+larkdraw is an open-source macOS vector design app developed through a
+conversational AI workflow. Its Metal-backed canvas supports importing Sketch
+documents.
 
-**中文：** 一款用 Vibe Coding 打造的开源 Sketch 复刻版 Mac 矢量设计软件。
+**中文：** 通过人机协作，在 Mac 上复刻 Sketch 的开源矢量设计软件。
 
 ## Interface preview
 
