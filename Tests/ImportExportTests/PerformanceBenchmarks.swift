@@ -253,28 +253,20 @@ import Testing
     // Ordinary document-space shadows are also cacheable. This guards the
     // optimization used by large UI kits with many drop shadows.
     scene.rootNodes[0].children[0].effects = [.init(offsetY: 2, blur: 2)]
-    let layer = CAMetalLayer()
-    layer.device = device
-    layer.pixelFormat = .bgra8Unorm
-    layer.framebufferOnly = false
-    layer.contentsScale = 1
-    layer.drawableSize = CGSize(width: 640, height: 480)
+    let drawableSize = CGSize(width: 640, height: 480)
+    let targetTexture = try makeOffscreenRenderTarget(device: device, size: drawableSize)
 
     let frameCount = 30
     var submittedFrames = 0
     for frame in 0..<frameCount {
-        guard let drawable = layer.nextDrawable() else {
-            print("[Benchmark] CAMetalLayer drawable unavailable, skipping cached viewport submission")
-            return
-        }
         let viewport = CanvasViewport(
             origin: Point2D(x: Double(frame * 24), y: Double(frame * 12)),
             zoomScale: 0.75,
             viewportSize: Size2D(width: 640, height: 480)
         )
         guard let commandBuffer = renderer.draw(
-            drawable: drawable,
-            drawableSize: layer.drawableSize,
+            targetTexture: targetTexture,
+            drawableSize: drawableSize,
             backingScale: 1,
             viewport: viewport,
             renderScene: scene
@@ -295,6 +287,18 @@ import Testing
     #expect(submittedFrames == frameCount)
 }
 
+private func makeOffscreenRenderTarget(device: MTLDevice, size: CGSize) throws -> MTLTexture {
+    let descriptor = MTLTextureDescriptor.texture2DDescriptor(
+        pixelFormat: .bgra8Unorm,
+        width: Int(size.width),
+        height: Int(size.height),
+        mipmapped: false
+    )
+    descriptor.storageMode = .private
+    descriptor.usage = [.renderTarget]
+    return try #require(device.makeTexture(descriptor: descriptor))
+}
+
 @MainActor
 @Test(.enabled(if: ProcessInfo.processInfo.environment["LARKDRAW_BENCH_SKETCH_URL"] != nil, "Requires LARKDRAW_BENCH_SKETCH_URL")) func metalRendererSubmitsImportedSketchTextureScene() throws {
     let sketchURL = try #require(benchmarkSketchURL())
@@ -310,19 +314,14 @@ import Testing
         return
     }
     let scene = SceneBuilder().build(from: imported.document, pageID: page.id)
-    let layer = CAMetalLayer()
-    layer.device = device
-    layer.pixelFormat = .bgra8Unorm
-    layer.framebufferOnly = false
-    layer.contentsScale = 1
-    layer.drawableSize = CGSize(width: 900, height: 700)
+    let drawableSize = CGSize(width: 900, height: 700)
+    let targetTexture = try makeOffscreenRenderTarget(device: device, size: drawableSize)
 
     // The document can be attached after the Metal view is created. Verify
     // that a scene captured before embedded fonts arrive is rebuilt afterward.
-    if let drawable = layer.nextDrawable(),
-       let commandBuffer = renderer.draw(
-           drawable: drawable,
-           drawableSize: layer.drawableSize,
+    if let commandBuffer = renderer.draw(
+           targetTexture: targetTexture,
+           drawableSize: drawableSize,
            backingScale: 1,
            viewport: CanvasViewport(
                origin: Point2D(),
@@ -337,18 +336,14 @@ import Testing
     renderer.setEmbeddedFonts(imported.document.embeddedFonts)
 
     for frame in 0..<30 {
-        guard let drawable = layer.nextDrawable() else {
-            print("[Benchmark] CAMetalLayer drawable unavailable, skipping texture scene submission")
-            return
-        }
         let viewport = CanvasViewport(
             origin: Point2D(x: Double(frame * 4), y: Double(frame * 2)),
             zoomScale: 0.5,
             viewportSize: Size2D(width: 900, height: 700)
         )
         guard let commandBuffer = renderer.draw(
-            drawable: drawable,
-            drawableSize: layer.drawableSize,
+            targetTexture: targetTexture,
+            drawableSize: drawableSize,
             backingScale: 1,
             viewport: viewport,
             renderScene: scene

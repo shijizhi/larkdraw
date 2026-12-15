@@ -1885,7 +1885,7 @@ final class CanvasMetalRenderer {
         glassPlanPageID = nil
     }
     func draw(
-        drawable: CAMetalDrawable,
+        targetTexture: MTLTexture,
         drawableSize: CGSize,
         backingScale: CGFloat,
         viewport: CanvasViewport,
@@ -1893,6 +1893,14 @@ final class CanvasMetalRenderer {
         interactionOverlay: CanvasMetalInteractionOverlay = .empty,
         completeRender: Bool = false
     ) -> MTLCommandBuffer? {
+        guard targetTexture.device.registryID == device.registryID,
+              targetTexture.textureType == .type2D,
+              targetTexture.sampleCount == 1,
+              targetTexture.pixelFormat == .bgra8Unorm,
+              targetTexture.usage.contains(.renderTarget) else {
+            print("[MetalFrame] rejected target texture: expected a single-sample BGRA8 2D render target from the renderer device")
+            return nil
+        }
         guard frameLimiter.acquire() else {
             perfFrameLimiterDrops += 1
             return nil
@@ -2178,7 +2186,7 @@ final class CanvasMetalRenderer {
                 uniforms: uniforms,
                 overlay: interactionOverlay,
                 completeRender: completeRender,
-                drawable: drawable
+                targetTexture: targetTexture
             )
             perfGlassEncodeMs = Double(DispatchTime.now().uptimeNanoseconds - glassStart) / 1_000_000
             if pageTrace {
@@ -2298,7 +2306,7 @@ final class CanvasMetalRenderer {
         encoder.endEncoding()
 
         let resolvePass = MTLRenderPassDescriptor()
-        resolvePass.colorAttachments[0].texture = drawable.texture
+        resolvePass.colorAttachments[0].texture = targetTexture
         resolvePass.colorAttachments[0].loadAction = .clear
         resolvePass.colorAttachments[0].storeAction = .store
         resolvePass.colorAttachments[0].clearColor = MTLClearColorMake(1, 1, 1, 1)
@@ -2308,7 +2316,7 @@ final class CanvasMetalRenderer {
         perfRenderPasses += 1
         drawTextureCopyPass(
             source: sceneColorTexture,
-            targetSize: SIMD2<Float>(Float(drawable.texture.width), Float(drawable.texture.height)),
+            targetSize: SIMD2<Float>(Float(targetTexture.width), Float(targetTexture.height)),
             in: resolveEncoder
         )
         resolveEncoder.endEncoding()
@@ -2804,7 +2812,7 @@ final class CanvasMetalRenderer {
         uniforms: Uniforms,
         overlay: CanvasMetalInteractionOverlay,
         completeRender: Bool,
-        drawable: CAMetalDrawable
+        targetTexture: MTLTexture
     ) {
         var frameUniforms = uniforms
         func makePass(loadColor: MTLLoadAction, loadDepth: MTLLoadAction, loadStencil: MTLLoadAction) -> MTLRenderPassDescriptor {
@@ -2923,7 +2931,7 @@ final class CanvasMetalRenderer {
         encoder.endEncoding()
 
         let finalPass = MTLRenderPassDescriptor()
-        finalPass.colorAttachments[0].texture = drawable.texture
+        finalPass.colorAttachments[0].texture = targetTexture
         finalPass.colorAttachments[0].loadAction = .clear
         finalPass.colorAttachments[0].storeAction = .store
         finalPass.colorAttachments[0].clearColor = MTLClearColorMake(1, 1, 1, 1)
@@ -2931,7 +2939,7 @@ final class CanvasMetalRenderer {
         perfRenderPasses += 1
         drawTextureCopyPass(
             source: sceneColorTexture,
-            targetSize: SIMD2<Float>(Float(drawable.texture.width), Float(drawable.texture.height)),
+            targetSize: SIMD2<Float>(Float(targetTexture.width), Float(targetTexture.height)),
             in: finalEncoder
         )
         finalEncoder.endEncoding()

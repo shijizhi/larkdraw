@@ -289,7 +289,7 @@ public final class CanvasMetalView: NSView, @preconcurrency CALayerDelegate {
             print("[PagePerf] main nextDrawable waitMs=\(String(format: "%.2f", drawableWaitMs))")
         }
         guard let commandBuffer = renderer.draw(
-                drawable: drawable,
+                targetTexture: drawable.texture,
                 drawableSize: metalLayer.drawableSize,
                 backingScale: metalLayer.contentsScale,
                 viewport: viewport,
